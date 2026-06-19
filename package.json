@@ -1,0 +1,14 @@
+{
+  "name": "market-lane-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "check": "node --check server.js && node --check db.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.14.1"
+  }
+}
